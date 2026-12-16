@@ -10,7 +10,7 @@ Sou formada em Engenharia de Software pela UNIFAN e trabalho como Analista de Si
 
 ## O que tem no site
 
-- **Projetos:** EventCampus, Nathéa Collection, detecção de fraturas com YOLOv8, Urbanize, AdminEvents, Sistema de Pedidos, Gestão de estoque e Parallel War, com filtro por área
+- **Projetos:** EventCampus, Pontely (sistema de ponto em uso numa empresa), site da rede Poly Plast, Nathéa Collection, detecção de fraturas com YOLOv8, Urbanize, AdminEvents, Sistema de Pedidos, Gestão de estoque e Parallel War, com filtro por área
 - **Como eu trabalho:** as etapas que sigo do planejamento ao deploy, com exemplos reais
 - **Artigos:** trabalhos escritos no padrão SBC
 - **Trajetória, formação e tecnologias**

@@ -7,40 +7,40 @@
 <meta name="description" content="Portfólio de Nathalia Marcelino Lima, engenheira de software full stack: mobile, web, APIs e visão computacional.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday-professional: portfolio de uma dev que também tem marca de moda
    IDEA um lookbook de projetos: cada trabalho como uma peça com sua própria arte, na cor vinho da marca dela
    PICTURE celular desenhado com o check-in por QR Code do EventCampus e anéis de raio GPS
    COLOUR branco, vinho #6e0f2c dominante, cereja #c2184b de acento, rosa-pálido #fbe9ee de apoio
-   TYPE Syne 800 display + Inter
+   TYPE Inter Tight 700 display + Inter
    LAYOUT laptop: faixa vinho com nome e celular; telefone: nome, celular, botões */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150a0e);--ink:light-dark(#1d0f14,#f8e9ee);--soft:light-dark(#6b5359,#c9aab3);--wine:light-dark(#6e0f2c,#3a0918);--cherry:light-dark(#c2184b,#ff6b93);--pale:light-dark(#fbe9ee,#24121a);--line:light-dark(#efd3db,#3c2229);--on:#fff}
-:root[data-theme=light]{color-scheme:light}
+:root{color-scheme:dark;--bg:#0d0609;--card:#150a0f;--ink:#f6e9ed;--soft:#bea2ac;--wine:#6e0f2c;--cherry:#ff6b93;--pale:#1b0d13;--line:#352029;--on:#fff}
+:root[data-theme=light]{color-scheme:dark}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 img,svg{max-width:100%}
-h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:'Inter Tight',Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
 h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
 h3{font-size:22px}
 .band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .lead{color:var(--soft);max-width:62ch;margin:0 0 28px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--wine) 94%,transparent);backdrop-filter:blur(8px);color:var(--on)}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,6,9,.82);border-bottom:1px solid var(--line);backdrop-filter:blur(8px);color:var(--on)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px)}
-.logo{font:800 20px Syne,sans-serif;text-decoration:none;letter-spacing:-.02em}
+.logo{font:800 20px 'Inter Tight',Inter,sans-serif;text-decoration:none;letter-spacing:-.02em}
 .logo b{color:#ffb3c7}
 .links{display:flex;gap:4px;flex-wrap:wrap}
 .links a{text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;opacity:.9}
 .links a:hover,.links a:focus-visible{background:rgba(255,255,255,.14);opacity:1;outline:none}
-.hero{background:var(--wine);color:var(--on)}
+.hero{background:#140509;color:var(--on);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(46px,7vw,88px);font-weight:800}
 .hero h1 span{display:block}
-.role{font:600 clamp(18px,2vw,22px)/1.35 Syne,sans-serif;margin:22px 0 14px;color:#ffd1dd}
+.role{font:600 clamp(18px,2vw,22px)/1.35 'Inter Tight',Inter,sans-serif;margin:22px 0 14px;color:#ffd1dd}
 .hero p{max-width:54ch;margin:0 0 26px;color:#f6dde4}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;font-size:15px}
@@ -50,14 +50,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .btn:focus-visible{outline:3px solid #ffb3c7;outline-offset:2px}
 .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
 .facts div{font-size:14px;color:#f1cdd7}
-.facts strong{display:block;font:700 22px Syne,sans-serif;color:#fff;white-space:nowrap}
+.facts strong{display:block;font:700 22px 'Inter Tight',Inter,sans-serif;color:#fff;white-space:nowrap}
 .phone{width:100%;max-width:400px;margin-inline:auto;display:block;aspect-ratio:400/480}
-.ring{transform-origin:200px 250px;animation:pulse 3.2s ease-out infinite}
+.ring{transform-origin:204px 250px;animation:pulse 3.2s ease-out infinite}
 .ring.r2{animation-delay:1.6s}
 @keyframes pulse{0%{transform:scale(.55);opacity:.7}100%{transform:scale(1.25);opacity:0}}
 @media(prefers-reduced-motion:reduce){.ring{animation:none;opacity:.35}html{scroll-behavior:auto}}
-.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;background:var(--pale);border-radius:28px;padding:clamp(22px,3.5vw,44px)}
-.feat .art{background:var(--bg);border-radius:20px;padding:12px}
+.feat{border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start;background:var(--pale);border-radius:28px;padding:clamp(22px,3.5vw,44px)}
+.feat .art{background:#fff7f9;border-radius:20px;padding:12px}
 .badge{display:inline-block;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--cherry);color:#fff;margin-bottom:12px}
 .feat h3{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
 .feat ul{padding-left:20px;margin:16px 0}
@@ -68,18 +68,22 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .repo a{font-size:14px;font-weight:600;text-decoration:none;color:var(--cherry);padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);min-height:44px;display:inline-flex;align-items:center}
 .repo a:hover,.repo a:focus-visible{border-color:var(--cherry);outline:none}
 .repo span{font-size:14px;color:var(--soft);padding:10px 0}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 22px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}
+.sub{font-size:15px;font-weight:600;color:var(--cherry);margin:0 0 14px;letter-spacing:0}
+.feat+.feat{margin-top:24px}
+@media(min-width:861px){.feat.flip>.art{order:-1}}
 .filters button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
 .filters button:focus-visible{outline:3px solid var(--cherry);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
-.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card)}
 .card[hidden]{display:none}
 .card .art{background:var(--pale);aspect-ratio:16/9}
 .card .art svg{width:100%;height:100%;display:block}
-.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .card .kind{font-size:13px;color:var(--cherry);font-weight:600;margin-bottom:6px}
-.card p{margin:10px 0 0;color:var(--soft);font-size:15.5px}
+.card p{margin:8px 0 0;color:var(--soft);font-size:15px}
+.card h3{font-size:20px}
 .card .repo{margin-top:auto;padding-top:16px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .list{list-style:none;padding:0;margin:0}
@@ -101,7 +105,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .clist a,.clist button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font:500 15px Inter,sans-serif;border:1px solid rgba(255,255,255,.2);cursor:pointer;text-align:left}
 .clist a:hover,.clist button:hover,.clist a:focus-visible,.clist button:focus-visible{background:rgba(255,255,255,.2);outline:none}
 .clist small{color:#ffd1dd;overflow-wrap:anywhere}
-footer{background:#3a0918;color:#e8c3cd;font-size:14px;padding:22px max(5vw,16px)}
+footer{background:#080305;border-top:1px solid var(--line);color:#e8c3cd;font-size:14px;padding:22px max(5vw,16px)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .avail{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;padding:6px 14px 6px 10px;border-radius:999px;background:rgba(255,255,255,.12);margin-bottom:22px}
 .avail i{width:10px;height:10px;border-radius:50%;background:#5ee39a;box-shadow:0 0 0 4px rgba(94,227,154,.25)}
@@ -112,9 +116,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .tabs button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
 .tabs button[aria-pressed=true]{background:#fff;color:#6e0f2c;border-color:#fff}
 .tabs button:focus-visible{outline:3px solid #ffb3c7;outline-offset:2px}
-.card{transition:transform .25s ease,border-color .25s ease}
+.card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 .card .art svg{transition:transform .5s ease}
-.card:hover{transform:translateY(-4px);border-color:var(--cherry)}
+.card:hover{transform:translateY(-4px);border-color:var(--cherry);box-shadow:0 18px 40px -18px rgba(255,107,147,.45)}
 .card:hover .art svg{transform:scale(1.05)}
 .card .art{overflow:hidden}
 .card .win{margin-top:12px;font-size:14.5px;padding:10px 12px;border-radius:12px;background:var(--pale);color:var(--ink)}
@@ -129,6 +133,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:860px){.route{grid-template-columns:minmax(0,1fr)}.route::before{top:14px;bottom:14px;left:13px;right:auto;width:4px;height:auto;background:linear-gradient(180deg,var(--wine),var(--cherry))}.route li{padding:0 0 0 52px}}
 @media(min-width:760px){.card.wide{grid-column:1/-1;flex-direction:row}.card.wide .art{flex:0 0 46%;aspect-ratio:auto;min-height:240px}.card.wide .body{padding:28px 32px}}
 @media(prefers-reduced-motion:reduce){.card,.card .art svg,.scr{transition:none}.card:hover{transform:none}.card:hover .art svg{transform:none}}
+.aboutg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.photo{margin:0;position:relative;aspect-ratio:1;border-radius:28px;overflow:hidden;background:var(--wine);display:grid;place-items:center;border:1px solid var(--line)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo img[hidden]{display:none}
+.mono{font:800 88px 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em;color:#ffb3c7}
+.aboutg p{color:var(--soft);max-width:62ch;margin:0 0 14px}
+.aboutg p b{color:var(--ink);font-weight:600}
+.more{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.more:hover,.more:focus-visible{border-color:var(--cherry);outline:none}
+.card .art{cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);padding:0;width:min(640px,92vw);max-height:88vh}
+dialog::backdrop{background:rgba(5,2,3,.72);backdrop-filter:blur(4px)}
+.dlg-art{background:var(--pale);aspect-ratio:16/9}
+.dlg-art svg{width:100%;height:100%;display:block}
+.dlg-b{padding:22px 24px 26px}
+.dlg-b h3{font-size:28px;margin:4px 0 10px}
+.dlg-b p{color:var(--soft);margin:0}
+.dlg-b .win{margin-top:14px;font-size:15px;padding:12px 14px;border-radius:12px;background:var(--pale)}
+.dlg-b .win b{color:var(--cherry)}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(13,6,9,.75);color:#fff;font-size:22px;cursor:pointer}
+.x:focus-visible{outline:3px solid var(--cherry)}
+@media(max-width:860px){.aboutg{grid-template-columns:minmax(0,1fr)}.photo{max-width:240px}}
 @media(max-width:860px){.hero .wrap,.feat,.two,.contact .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:320px}}
 @media(max-width:600px){.links a{padding:8px 9px;font-size:14px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.facts{gap:18px}}
 </style>
@@ -136,7 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <body>
 <nav aria-label="Principal"><div class="wrap">
   <a class="logo" href="#inicio">Nathalia<b>.</b></a>
-  <div class="links"><a href="#projetos">Projetos</a><a href="#processo">Como trabalho</a><a href="#artigos">Artigos</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></div>
+  <div class="links"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#processo">Como trabalho</a><a href="#artigos">Artigos</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></div>
 </div></nav>
 
 <header class="hero band" id="inicio"><div class="wrap">
@@ -144,7 +170,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="avail"><i></i>Disponível para vagas remotas</div>
     <h1><span>Nathalia</span><span>Marcelino Lima</span></h1>
     <div class="role">Engenheira de Software · full stack: mobile, web, APIs e visão computacional</div>
-    <p>Engenheira de Software formada pela UNIFAN. Construo produtos do banco de dados ao app no celular, e coloco no ar: o EventCampus roda hoje com API, painel web e app Android. Também criei e mantenho a loja online da minha marca de moda.</p>
+    <p>Engenheira de Software formada pela UNIFAN. Construo produtos do banco de dados ao app no celular, e coloco no ar: o EventCampus roda com API, painel web e app Android, e o Pontely, meu sistema de ponto eletrônico, já foi vendido e está em uso numa empresa.</p>
     <div class="cta">
       <a class="btn solid" href="#projetos">Ver projetos</a>
       <a class="btn ghost" href="https://github.com/natmarcelino" target="_blank" rel="noopener">GitHub</a>
@@ -158,21 +184,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </div>
   <div class="heroart">
-  <svg class="phone" viewBox="0 0 400 480" role="img" aria-label="Celular alternando entre telas de três projetos: EventCampus, Nathéa Collection e detecção de fraturas">
+  <svg class="phone" viewBox="0 0 400 480" role="img" aria-label="Celular alternando entre telas de quatro projetos: EventCampus, Pontely, Nathéa Collection e detecção de fraturas">
     <defs>
       <linearGradient id="gb" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2a0611"/><stop offset="1" stop-color="#14030a"/></linearGradient>
       <linearGradient id="gs" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fbe9ee"/></linearGradient>
     </defs>
-    <circle class="ring" cx="200" cy="250" r="190" fill="none" stroke="#ff8fab" stroke-width="2"/>
-    <circle class="ring r2" cx="200" cy="250" r="190" fill="none" stroke="#ff8fab" stroke-width="2"/>
-    <circle cx="200" cy="250" r="150" fill="#8a1838" opacity=".55"/>
+    <circle class="ring" cx="204" cy="250" r="190" fill="none" stroke="#ff8fab" stroke-width="2"/>
+    <circle class="ring r2" cx="204" cy="250" r="190" fill="none" stroke="#ff8fab" stroke-width="2"/>
+    <circle cx="204" cy="250" r="150" fill="#6e0f2c" opacity=".55"/>
     <ellipse cx="208" cy="462" rx="110" ry="12" fill="#3a0918" opacity=".55"/>
     <rect x="112" y="22" width="184" height="430" rx="34" fill="url(#gb)"/>
     <rect x="112" y="22" width="184" height="430" rx="34" fill="none" stroke="#ffb3c7" stroke-opacity=".35"/>
     <rect x="122" y="34" width="164" height="406" rx="26" fill="url(#gs)"/>
     <rect x="178" y="42" width="52" height="10" rx="5" fill="#14030a"/>
     <g class="scr" id="s0">
-    <text x="138" y="84" font-family="Syne,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">EventCampus</text>
+    <text x="138" y="84" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">EventCampus</text>
     <text x="138" y="104" font-family="Inter,sans-serif" font-size="11" fill="#6b5359">Check-in do evento</text>
     <g id="qr" transform="translate(146 118)"></g>
     <rect x="138" y="262" width="132" height="44" rx="12" fill="#fff" stroke="#efd3db"/>
@@ -185,19 +211,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <rect x="138" y="372" width="62" height="46" rx="10" fill="#fbe9ee"/>
     <rect x="208" y="372" width="62" height="46" rx="10" fill="#fbe9ee"/>
     <text x="146" y="391" font-family="Inter,sans-serif" font-size="9" fill="#6b5359">Inscrições</text>
-    <text x="146" y="408" font-family="Syne,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Minhas</text>
+    <text x="146" y="408" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Minhas</text>
     <text x="216" y="391" font-family="Inter,sans-serif" font-size="9" fill="#6b5359">Horas</text>
-    <text x="216" y="408" font-family="Syne,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Compl.</text>
+    <text x="216" y="408" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Compl.</text>
     <g transform="translate(318 118)"><path d="M0 22C0 10 9 0 21 0s21 10 21 22c0 16-21 36-21 36S0 38 0 22z" fill="#c2184b"/><circle cx="21" cy="21" r="8" fill="#fff"/></g>
     </g>
     <g class="scr off" id="s1">
     <rect x="122" y="60" width="164" height="378" fill="#fff"/>
-    <text x="138" y="84" font-family="Syne,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">Nathéa Collection</text>
+    <text x="138" y="84" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">Nathéa Collection</text>
     <text x="138" y="104" font-family="Inter,sans-serif" font-size="11" fill="#6b5359">Moda feminina</text>
     <rect x="138" y="116" width="132" height="88" rx="12" fill="#6e0f2c"/>
     <path d="M232 132c-5 0-8 4-7 8 1 3 4 4 6 5l-30 20h62l-30-20" fill="none" stroke="#ffb3c7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="150" y="150" font-family="Syne,sans-serif" font-weight="700" font-size="14" fill="#fff">Nova</text>
-    <text x="150" y="168" font-family="Syne,sans-serif" font-weight="700" font-size="14" fill="#fff">coleção</text>
+    <text x="150" y="150" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="14" fill="#fff">Nova</text>
+    <text x="150" y="168" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="14" fill="#fff">coleção</text>
     <rect x="138" y="216" width="62" height="90" rx="10" fill="#fbe9ee"/>
     <rect x="208" y="216" width="62" height="90" rx="10" fill="#fbe9ee"/>
     <path d="M161 230h16l-3 12 10 40h-30l10-40z" fill="#c2184b"/>
@@ -208,9 +234,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <text x="204" y="363" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#fff">Pedir pelo WhatsApp</text>
     <text x="204" y="406" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" fill="#6b5359">natheacollection.com.br</text>
     </g>
+    <g class="scr off" id="s3">
+    <rect x="122" y="60" width="164" height="378" fill="#fff"/>
+    <text x="138" y="84" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">Pontely</text>
+    <text x="138" y="104" font-family="Inter,sans-serif" font-size="11" fill="#6b5359">Registro de ponto</text>
+    <circle cx="204" cy="168" r="48" fill="#fbe9ee"/>
+    <circle cx="204" cy="168" r="48" fill="none" stroke="#6e0f2c" stroke-width="3"/>
+    <path d="M204 168V138M204 168l20 12" stroke="#c2184b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="204" cy="168" r="4" fill="#6e0f2c"/>
+    <text x="204" y="242" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="30" fill="#1d0f14">08:29</text>
+    <rect x="138" y="258" width="132" height="44" rx="12" fill="#fff" stroke="#efd3db"/>
+    <path d="M150 272c0-5 4-8 8-8s8 3 8 8c0 6-8 14-8 14s-8-8-8-14z" fill="#c2184b"/>
+    <circle cx="158" cy="272" r="3" fill="#fff"/>
+    <text x="172" y="277" font-family="Inter,sans-serif" font-size="10.5" font-weight="600" fill="#1d0f14">Local registrado</text>
+    <text x="172" y="291" font-family="Inter,sans-serif" font-size="9.5" fill="#6b5359">na batida de ponto</text>
+    <rect x="138" y="314" width="132" height="40" rx="20" fill="#6e0f2c"/>
+    <text x="204" y="339" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#fff">Registrar entrada</text>
+    <text x="146" y="380" font-family="Inter,sans-serif" font-size="10" fill="#6b5359">Entrada</text>
+    <text x="262" y="380" text-anchor="end" font-family="Inter,sans-serif" font-size="10" font-weight="600" fill="#1d0f14">08:29</text>
+    <rect x="146" y="388" width="116" height="1" fill="#efd3db"/>
+    <text x="146" y="404" font-family="Inter,sans-serif" font-size="10" fill="#6b5359">Intervalo</text>
+    <text x="262" y="404" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#6b5359">a registrar</text>
+    </g>
     <g class="scr off" id="s2">
     <rect x="122" y="60" width="164" height="378" fill="#fff"/>
-    <text x="138" y="84" font-family="Syne,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">Raio-X</text>
+    <text x="138" y="84" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="15" fill="#6e0f2c">Raio-X</text>
     <text x="138" y="104" font-family="Inter,sans-serif" font-size="11" fill="#6b5359">YOLOv8s · FracAtlas</text>
     <rect x="138" y="116" width="132" height="152" rx="12" fill="#1d0f14"/>
     <g transform="rotate(-28 204 192)"><rect x="196" y="128" width="16" height="128" rx="8" fill="#f3e3e8"/><circle cx="198" cy="130" r="9" fill="#f3e3e8"/><circle cx="210" cy="130" r="9" fill="#f3e3e8"/><circle cx="198" cy="254" r="9" fill="#f3e3e8"/><circle cx="210" cy="254" r="9" fill="#f3e3e8"/><path d="M194 186l8 4-5 6 13 3" stroke="#1d0f14" stroke-width="2.5" fill="none"/></g>
@@ -220,15 +268,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <rect x="138" y="280" width="62" height="54" rx="10" fill="#fbe9ee"/>
     <rect x="208" y="280" width="62" height="54" rx="10" fill="#fbe9ee"/>
     <text x="146" y="300" font-family="Inter,sans-serif" font-size="9" fill="#6b5359">Precisão</text>
-    <text x="146" y="320" font-family="Syne,sans-serif" font-weight="700" font-size="15" fill="#6e0f2c">0,695</text>
+    <text x="146" y="320" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="15" fill="#6e0f2c">0,695</text>
     <text x="216" y="300" font-family="Inter,sans-serif" font-size="9" fill="#6b5359">Recall</text>
-    <text x="216" y="320" font-family="Syne,sans-serif" font-weight="700" font-size="15" fill="#6e0f2c">0,527</text>
+    <text x="216" y="320" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="15" fill="#6e0f2c">0,527</text>
     <rect x="138" y="348" width="132" height="40" rx="20" fill="#6e0f2c"/>
     <text x="204" y="373" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#fff">Analisar imagem</text>
     </g>
   </svg>
   <div class="tabs" role="group" aria-label="Escolher projeto na tela do celular">
     <button type="button" id="t0" data-s="0" aria-pressed="true">EventCampus</button>
+    <button type="button" id="t3" data-s="3" aria-pressed="false">Pontely</button>
     <button type="button" id="t1" data-s="1" aria-pressed="false">Nathéa</button>
     <button type="button" id="t2" data-s="2" aria-pressed="false">Raio-X com IA</button>
   </div>
@@ -236,10 +285,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></header>
 
 <main>
+<section class="band" id="sobre"><div class="wrap aboutg">
+  <figure class="photo">
+    <span class="mono" aria-hidden="true">NM</span>
+    <img id="foto" src="img/foto.jpg" alt="Foto de Nathalia Marcelino Lima" width="600" height="600">
+  </figure>
+  <div>
+    <h2>Sobre mim</h2>
+    <p>Comecei na tecnologia pelo <b>suporte técnico da Vivo</b>, resolvendo problemas de clientes, e depois fui para a consultoria de negócios. Foi ali que aprendi a entender o problema antes de pensar na solução.</p>
+    <p>Na Engenharia de Software descobri que gosto de levar um sistema do zero até as mãos de quem vai usar. Hoje sou <b>Analista de Sistemas</b>.</p>
+  </div>
+</div></section>
 <section class="band" id="projetos"><div class="wrap">
   <h2>Projetos</h2>
-  <p class="lead">Do sistema de eventos que está no ar à loja da minha marca: projetos pessoais e em equipe, com o que cada um tem de mais interessante por dentro.</p>
+  <p class="lead">Dois sistemas em produção, usados por pessoas reais, e outros projetos de mobile, web, IA e integração.</p>
 
+  <h3 class="sub">Em produção</h3>
   <article class="feat">
     <div>
       <span class="badge">Projeto principal</span>
@@ -263,15 +324,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <svg viewBox="0 0 480 400" role="img" aria-label="Arquitetura do EventCampus: app, painel web, API e banco de dados">
         <g font-family="Inter,sans-serif" font-size="14">
           <rect x="24" y="30" width="180" height="96" rx="16" fill="#fbe9ee" stroke="#6e0f2c" stroke-width="2"/>
-          <text x="44" y="68" font-family="Syne,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">App do aluno</text>
+          <text x="44" y="68" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">App do aluno</text>
           <text x="44" y="92" fill="#6b5359">React Native · Expo</text>
           <rect x="276" y="30" width="180" height="96" rx="16" fill="#fbe9ee" stroke="#6e0f2c" stroke-width="2"/>
-          <text x="296" y="68" font-family="Syne,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">Painel web</text>
+          <text x="296" y="68" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">Painel web</text>
           <text x="296" y="92" fill="#6b5359">HTML · CSS · JS</text>
           <path d="M114 126v46h126M366 126v46H240v28" fill="none" stroke="#c2184b" stroke-width="3"/>
           <path d="M232 192l8 12 8-12" fill="#c2184b"/>
           <rect x="120" y="206" width="240" height="84" rx="16" fill="#6e0f2c"/>
-          <text x="140" y="242" font-family="Syne,sans-serif" font-weight="700" font-size="18" fill="#fff">API REST</text>
+          <text x="140" y="242" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="18" fill="#fff">API REST</text>
           <text x="140" y="266" fill="#ffd1dd">Spring Boot 3.2 · JWT · Render</text>
           <path d="M240 290v30" stroke="#c2184b" stroke-width="3"/>
           <path d="M232 312l8 12 8-12" fill="#c2184b"/>
@@ -284,6 +345,48 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </article>
 
+  <article class="feat flip">
+    <div>
+      <span class="badge">Produto próprio · em uso</span>
+      <h3>Pontely</h3>
+      <p>Sistema de ponto eletrônico que criei para resolver um problema real da loja: controle de horas e atrasos. A Poly Plast comprou o sistema e a equipe usa no dia a dia.</p>
+      <ul>
+        <li>Registro de entrada, intervalo e saída com a localização de cada batida</li>
+        <li>Feito para o celular, que é onde a equipe bate o ponto</li>
+        <li>Jornada configurável por dia da semana e folga semanal definida pelo administrador</li>
+        <li>Front-end em React, API em Node.js e banco PostgreSQL, publicado no Render</li>
+      </ul>
+      <ul class="tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Geolocalização</li><li>Render</li></ul>
+      <div class="repo">
+        <a href="https://github.com/natmarcelino/sistema-ponto" target="_blank" rel="noopener">Repositório ↗</a>
+      </div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 480 400" role="img" aria-label="Arquitetura do Pontely: ponto no celular e painel do administrador, API Node.js e banco PostgreSQL">
+        <g font-family="Inter,sans-serif" font-size="14">
+          <rect x="24" y="30" width="180" height="96" rx="16" fill="#fbe9ee" stroke="#6e0f2c" stroke-width="2"/>
+          <text x="44" y="68" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">Ponto no celular</text>
+          <text x="44" y="92" fill="#6b5359">React · localização</text>
+          <rect x="276" y="30" width="180" height="96" rx="16" fill="#fbe9ee" stroke="#6e0f2c" stroke-width="2"/>
+          <text x="296" y="68" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="17" fill="#6e0f2c">Painel do admin</text>
+          <text x="296" y="92" fill="#6b5359">Jornadas e folgas</text>
+          <path d="M114 126v46h126M366 126v46H240v28" fill="none" stroke="#c2184b" stroke-width="3"/>
+          <path d="M232 192l8 12 8-12" fill="#c2184b"/>
+          <rect x="120" y="206" width="240" height="84" rx="16" fill="#6e0f2c"/>
+          <text x="140" y="242" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="18" fill="#fff">API Node.js</text>
+          <text x="140" y="266" fill="#ffd1dd">Batidas e jornadas · Render</text>
+          <path d="M240 290v30" stroke="#c2184b" stroke-width="3"/>
+          <path d="M232 312l8 12 8-12" fill="#c2184b"/>
+          <ellipse cx="240" cy="338" rx="74" ry="12" fill="#c2184b"/>
+          <rect x="166" y="338" width="148" height="34" fill="#c2184b"/>
+          <ellipse cx="240" cy="372" rx="74" ry="12" fill="#a3123f"/>
+          <text x="240" y="362" text-anchor="middle" font-weight="600" fill="#fff">PostgreSQL</text>
+        </g>
+      </svg>
+    </div>
+  </article>
+
+  <h3 class="sub" style="margin-top:56px">Outros projetos</h3>
   <div class="filters" role="group" aria-label="Filtrar projetos">
     <button type="button" id="f-todos" data-f="todos" aria-pressed="true">Todos</button>
     <button type="button" id="f-mobile" data-f="mobile" aria-pressed="false">Mobile</button>
@@ -301,7 +404,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <li><h3>Planejo e documento</h3><p>Requisitos, regras de negócio, diagramas e casos de uso antes de abrir o editor.</p><span class="ex">Documentação do EventCampus com cada requisito marcado como implementado ou planejado</span></li>
     <li><h3>Construo de ponta a ponta</h3><p>Banco, API, painel web e app mobile, com autenticação e regras de segurança.</p><span class="ex">PostgreSQL, Spring Boot com JWT, painel em JS e app em React Native</span></li>
     <li><h3>Evoluo em versões</h3><p>Entrego em versões menores e melhoro a cada retorno de quem usa.</p><span class="ex">Novas versões do app Android publicadas via EAS conforme o sistema evoluía</span></li>
-    <li><h3>Coloco no ar</h3><p>Deploy, domínio e monitoramento, para o sistema continuar funcionando depois da entrega.</p><span class="ex">Render, Neon, UptimeRobot e EAS no EventCampus; Hostinger e Registro.br na Nathéa</span></li>
+    <li><h3>Coloco no ar</h3><p>Deploy, domínio e monitoramento, para o sistema continuar funcionando depois da entrega.</p><span class="ex">Render, Neon, UptimeRobot e EAS no EventCampus; Render também no Pontely; Hostinger e Registro.br na Nathéa</span></li>
   </ol>
 </div></section>
 
@@ -321,7 +424,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div>
       <h2>Trajetória</h2>
       <ul class="list tl">
-        <li><span class="when">abr. 2026–atual</span><div><b>Analista de Sistemas</b><small>Poly Plast</small></div></li>
+        <li><span class="when">abr. 2026–atual</span><div><b>Analista de Sistemas</b><small>Poly Plast · criei o Pontely, sistema de ponto em uso na empresa, e a proposta do novo site com catálogo da rede</small></div></li>
         <li><span class="when">2023–2026</span><div><b>Consultora de Negócios</b><small>Telefônica Brasil (Vivo)</small></div></li>
         <li><span class="when">2022–2023</span><div><b>Analista de Suporte Técnico</b><small>Telefônica Brasil (Vivo)</small></div></li>
         <li><span class="when">Atual</span><div><b>Fundadora da Nathéa Collection</b><small>Marca de moda feminina com loja online própria</small></div></li>
@@ -356,36 +459,51 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </ul>
 </div></section>
 </main>
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <button type="button" class="x" id="dlg-x" aria-label="Fechar">×</button>
+  <div class="dlg-art" id="dlg-art" aria-hidden="true"></div>
+  <div class="dlg-b">
+    <div class="kind" id="dlg-k" style="font-size:13px;color:var(--cherry);font-weight:600"></div>
+    <h3 id="dlg-t"></h3>
+    <p id="dlg-d"></p>
+    <div class="win" id="dlg-hl"></div>
+    <ul class="tags" id="dlg-s"></ul>
+    <div class="repo" id="dlg-l"></div>
+  </div>
+</dialog>
 <footer><div class="wrap"><span>© 2026 Nathalia Marcelino Lima</span><span>Feito à mão em HTML, CSS e JavaScript</span></div></footer>
 
 <script>
 {
 const P=[
- {id:'nathea',f:['web'],kind:'E-commerce · projeto pessoal',t:'Nathéa Collection',d:'Loja online da minha marca de moda feminina, criada e publicada por mim: site em um único HTML com checkout pelo WhatsApp, domínio próprio no Registro.br e hospedagem na Hostinger.',s:['HTML','CSS','JavaScript','WhatsApp','Hostinger','DNS'],l:[['Ver site','https://natheacollection.com.br']],art:'nathea',w:'Do domínio ao checkout: fiz tudo sozinha, inclusive DNS e hospedagem.'},
- {id:'yolo',f:['ia'],kind:'Visão computacional',t:'Detecção de fraturas ósseas',d:'Treino de um modelo YOLOv8s para detectar fraturas em raios-X. O primeiro dataset tinha anotações corrompidas; troquei pelo FracAtlas e o modelo chegou a precisão de 0,695 e recall de 0,527.',s:['Python','YOLOv8','Ultralytics','OpenCV','Google Colab','FracAtlas'],l:[],art:'yolo',w:'Descobri que o problema era o dataset, não o modelo, e troquei a base de dados.'},
- {id:'urbanize',f:['mobile'],kind:'App mobile · em dupla',t:'Urbanize',d:'App em que o cidadão reporta problemas urbanos, pede serviços e acompanha o andamento dos chamados. Login, cadastro, geração de token e dados persistidos em banco. Feito com o dev Phelipe.',s:['React Native','Expo','Autenticação','Banco de dados'],l:[],art:'urbanize'},
- {id:'admin',f:['mobile'],kind:'Android nativo',t:'AdminEvents',d:'App Android para gestão de eventos com controle de acesso por papel (organizador e admin), cadastro de atividades e controle de presença.',s:['Kotlin','Jetpack Compose','Material 3','Firebase Auth','Firestore'],l:[],priv:true,art:'admin',w:'Android nativo com Compose e Firebase, fora do meu stack habitual.'},
- {id:'pedidos',f:['int','web'],kind:'Integração de aplicações · em grupo',t:'Sistema de Pedidos',d:'O mesmo sistema integrado de três formas ao longo do semestre: troca de arquivos CSV com Estoque e Financeiro, integração direta por PostgreSQL com Produtos e Entregas, e por fim API REST. Também adicionei uma interface web.',s:['Python','PostgreSQL','API REST','CSV','Contratos de integração'],l:[['Repositório','https://github.com/Amandinha077/grupo5-pedidos']],art:'pedidos',w:'Três estratégias de integração no mesmo sistema: CSV, banco compartilhado e API REST.'},
- {id:'estoque',f:['web'],kind:'Projeto full stack',t:'Gestão de estoque',d:'Aplicação full stack de controle de estoque para o contexto de uma distribuidora de bebidas.',s:['Python','Flask','SQLAlchemy','Git'],l:[],art:'estoque'},
- {id:'parallel',f:['int'],kind:'Sistemas distribuídos · em grupo',t:'Parallel War',d:'Desafio prático "Operação Código Acelerado", em que cada grupo acelera o mesmo problema com programação paralela. Nosso Grupo Vermelho fez a versão em Python.',s:['Python','Programação paralela','Sistemas distribuídos'],l:[],art:'parallel'}
+ {id:'nathea',f:['web'],kind:'E-commerce · no ar',t:'Nathéa Collection',d:'Loja online da minha marca de moda, feita e publicada por mim, com checkout pelo WhatsApp, domínio próprio e hospedagem na Hostinger.',s:['HTML','CSS','JavaScript','Hostinger'],l:[['Ver site','https://natheacollection.com.br']],art:'nathea',m:"Criei e publiquei sozinha a loja da Nathéa Collection, minha marca de moda feminina. O site é um único arquivo HTML, com vitrine de produtos e pedido finalizado pelo WhatsApp. Também configurei o domínio no Registro.br, o DNS e a hospedagem na Hostinger.",hl:"Do domínio ao checkout, tudo feito por mim."},
+ {id:'catalogo',f:['web'],kind:'Site e catálogo · proposta',t:'Site da rede Poly Plast',d:'Novo site para uma rede com lojas em 11 estados: catálogo digital de produtos e filtro por estado, porque o preço muda de loja para loja.',s:['Front-end','Catálogo','Render'],l:[],art:'catalogo',m:"Proposta de novo site para a rede Poly Plast, que tem lojas físicas em 11 estados. O catálogo digital mostra os produtos com filtro por estado, já que os preços variam de uma loja para outra. Está publicado no Render como site estático.",hl:"A ideia é que todas as lojas da rede usem o mesmo catálogo."},
+ {id:'yolo',f:['ia'],kind:'Visão computacional',t:'Detecção de fraturas',d:'YOLOv8s treinado para achar fraturas em raio-X. Achei anotações corrompidas no primeiro dataset, troquei pelo FracAtlas e cheguei a precisão de 0,695.',s:['Python','YOLOv8','OpenCV','Colab'],l:[],art:'yolo',m:"Treinei um modelo YOLOv8s com OpenCV no Google Colab para detectar fraturas ósseas em raios-X. O primeiro dataset tinha anotações corrompidas, com textos de marca d'água marcados como se fossem fraturas. Troquei pelo FracAtlas, um dataset acadêmico, e o modelo chegou a precisão de 0,695 e recall de 0,527.",hl:"Descobri que o problema era o dataset, não o modelo."},
+ {id:'pedidos',f:['int','web'],kind:'Integração · em grupo',t:'Sistema de Pedidos',d:'Um sistema integrado de quatro formas: arquivos CSV, banco PostgreSQL compartilhado, API REST e, por fim, GraphQL com RabbitMQ e n8n.',s:['Python','PostgreSQL','GraphQL','RabbitMQ'],l:[['Repositório','https://github.com/Amandinha077/grupo5-pedidos']],art:'pedidos',m:"Trabalho em grupo de Integração de Aplicações. O mesmo Sistema de Pedidos foi integrado a outros sistemas de formas diferentes ao longo do semestre: troca de arquivos CSV, banco PostgreSQL compartilhado, API REST em Python e, no trabalho integrador, GraphQL com mensageria RabbitMQ e automações no n8n. Também adicionei uma interface web.",hl:"Cada fase usou uma estratégia de integração diferente."},
+ {id:'urbanize',f:['mobile'],kind:'App mobile · em dupla',t:'Urbanize',d:'App em que o cidadão reporta problemas urbanos e acompanha os chamados, com login e token de acesso.',s:['React Native','Expo'],l:[],art:'urbanize',m:"App mobile em React Native e Expo, desenvolvido em dupla. Na parte do cidadão, a pessoa reporta problemas urbanos, solicita serviços e acompanha o andamento dos chamados. Tem login, cadastro, geração de token e dados do usuário salvos em banco.",hl:""},
+ {id:'admin',f:['mobile'],kind:'Android nativo',t:'AdminEvents',d:'App Android para gestão de eventos, com acesso por papel (organizador e admin) e controle de presença.',s:['Kotlin','Compose','Firebase'],l:[],priv:true,art:'admin',m:"App Android nativo em Kotlin, com Jetpack Compose e Material 3. Usa Firebase Auth e Firestore para login e dados, com controle de acesso por papel (organizador e admin), cadastro de atividades e controle de presença.",hl:"Android nativo do zero, fora do meu stack habitual."},
+ {id:'estoque',f:['web'],kind:'Full stack',t:'Gestão de estoque',d:'Aplicação web de controle de estoque para uma distribuidora de bebidas.',s:['Python','Flask','SQLAlchemy'],l:[],art:'estoque',m:"Aplicação full stack de controle de estoque feita em Python com Flask e SQLAlchemy, pensada para o contexto de uma distribuidora de bebidas.",hl:""},
+ {id:'parallel',f:['int'],kind:'Sistemas distribuídos · em grupo',t:'Parallel War',d:'Desafio de acelerar o mesmo problema com programação paralela. Nosso grupo fez a versão em Python.',s:['Python','Paralelismo'],l:[],art:'parallel',m:"Desafio prático \"Operação Código Acelerado\" da disciplina de Sistemas Distribuídos. Cada grupo precisava acelerar o mesmo problema com programação paralela, e o nosso fez a versão em Python.",hl:""}
 ];
 const W='#6e0f2c',C='#c2184b',L='#fbe9ee';
 const ART={
- nathea:`<rect x="0" y="0" width="320" height="180" fill="${L}"/><path d="M160 36c-9 0-14 7-12 14 1 5 6 7 10 9L76 112h168l-80-53" fill="none" stroke="${W}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M88 112h144l-14 54H102z" fill="${W}"/><path d="M128 112v-8a32 18 0 0 1 64 0v8" fill="none" stroke="${C}" stroke-width="4"/><g transform="rotate(14 250 70)"><rect x="232" y="44" width="46" height="62" rx="6" fill="#fff" stroke="${W}" stroke-width="2"/><circle cx="255" cy="56" r="4" fill="${C}"/><rect x="242" y="72" width="26" height="4" rx="2" fill="${W}"/><rect x="242" y="82" width="18" height="4" rx="2" fill="${C}"/></g><text x="160" y="146" text-anchor="middle" font-family="Syne,sans-serif" font-weight="800" font-size="16" fill="#fff">NATHÉA</text>`,
+ pontely:`<rect width="320" height="180" fill="${L}"/><circle cx="130" cy="92" r="58" fill="#fff" stroke="${W}" stroke-width="5"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>{const a=i*Math.PI/6;return `<rect x="${(130+Math.sin(a)*48-2).toFixed(1)}" y="${(92-Math.cos(a)*48-2).toFixed(1)}" width="4" height="4" rx="2" fill="${W}"/>`}).join('')}<path d="M130 92V56M130 92l26 14" stroke="${C}" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="130" cy="92" r="6" fill="${W}"/><g transform="translate(206 54)"><path d="M0 30C0 13 13 0 30 0s30 13 30 30c0 22-30 52-30 52S0 52 0 30z" fill="${C}"/><circle cx="30" cy="30" r="11" fill="#fff"/></g><rect x="190" y="146" width="96" height="22" rx="11" fill="${W}"/><text x="238" y="161" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#fff">Entrada 08:29</text>`,
+ nathea:`<rect x="0" y="0" width="320" height="180" fill="${L}"/><path d="M160 36c-9 0-14 7-12 14 1 5 6 7 10 9L76 112h168l-80-53" fill="none" stroke="${W}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M88 112h144l-14 54H102z" fill="${W}"/><path d="M128 112v-8a32 18 0 0 1 64 0v8" fill="none" stroke="${C}" stroke-width="4"/><g transform="rotate(14 250 70)"><rect x="232" y="44" width="46" height="62" rx="6" fill="#fff" stroke="${W}" stroke-width="2"/><circle cx="255" cy="56" r="4" fill="${C}"/><rect x="242" y="72" width="26" height="4" rx="2" fill="${W}"/><rect x="242" y="82" width="18" height="4" rx="2" fill="${C}"/></g><text x="160" y="146" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="16" fill="#fff">NATHÉA</text>`,
+ catalogo:`<rect width="320" height="180" fill="${L}"/><rect x="40" y="22" width="240" height="140" rx="12" fill="#fff" stroke="${W}" stroke-width="3"/><rect x="40" y="22" width="240" height="28" rx="12" fill="${W}"/><rect x="40" y="38" width="240" height="12" fill="${W}"/>${['GO','DF','BA','PE'].map((s,i)=>`<rect x="${54+i*40}" y="60" width="34" height="18" rx="9" fill="${i===0?C:L}"/><text x="${71+i*40}" y="73" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" font-weight="600" fill="${i===0?'#fff':W}">${s}</text>`).join('')}${[0,1,2,3].map(i=>`<rect x="${54+i*55}" y="88" width="46" height="40" rx="6" fill="${L}"/><rect x="${54+i*55}" y="134" width="${30+(i%2)*10}" height="6" rx="3" fill="${W}" opacity=".7"/><rect x="${54+i*55}" y="145" width="20" height="6" rx="3" fill="${C}"/>`).join('')}`,
  yolo:`<rect width="320" height="180" fill="#1d0f14"/><path d="M70 150c10-8 20-8 26-18l64-90c6-10 2-20 12-26 12-6 24 4 20 16-2 6 10 12 4 22l-64 92c-6 10-2 18-12 24-12 8-26-4-20-14 2-4-8-2-30-6z" fill="#f3e3e8" opacity=".92"/><path d="M136 80l12 6-6 8 12 4" stroke="#1d0f14" stroke-width="3" fill="none"/><rect x="114" y="62" width="62" height="50" fill="none" stroke="#ff6b93" stroke-width="3" stroke-dasharray="7 5"/><rect x="114" y="44" width="64" height="18" fill="#ff6b93"/><text x="120" y="57" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#1d0f14">fratura</text><text x="214" y="150" font-family="Inter,sans-serif" font-size="12" fill="#ffd1dd">P 0,695 · R 0,527</text>`,
- urbanize:`<rect width="320" height="180" fill="${L}"/><g fill="${W}"><rect x="20" y="96" width="40" height="84"/><rect x="66" y="66" width="46" height="114"/><rect x="118" y="108" width="34" height="72"/><rect x="200" y="80" width="44" height="100"/><rect x="250" y="112" width="52" height="68"/></g><g fill="${L}" opacity=".6">${[0,1,2,3,4,5].map(i=>`<rect x="${74+(i%2)*18}" y="${78+Math.floor(i/2)*22}" width="10" height="12"/><rect x="${208+(i%2)*18}" y="${92+Math.floor(i/2)*22}" width="10" height="12"/>`).join('')}</g><rect x="0" y="168" width="320" height="12" fill="#3a0918"/><g transform="translate(158 40)"><path d="M0 26C0 12 11 0 25 0s25 12 25 26c0 19-25 44-25 44S0 45 0 26z" fill="${C}"/><text x="25" y="33" text-anchor="middle" font-family="Syne,sans-serif" font-weight="800" font-size="20" fill="#fff">!</text></g>`,
+ urbanize:`<rect width="320" height="180" fill="${L}"/><g fill="${W}"><rect x="20" y="96" width="40" height="84"/><rect x="66" y="66" width="46" height="114"/><rect x="118" y="108" width="34" height="72"/><rect x="200" y="80" width="44" height="100"/><rect x="250" y="112" width="52" height="68"/></g><g fill="${L}" opacity=".6">${[0,1,2,3,4,5].map(i=>`<rect x="${74+(i%2)*18}" y="${78+Math.floor(i/2)*22}" width="10" height="12"/><rect x="${208+(i%2)*18}" y="${92+Math.floor(i/2)*22}" width="10" height="12"/>`).join('')}</g><rect x="0" y="168" width="320" height="12" fill="#3a0918"/><g transform="translate(158 40)"><path d="M0 26C0 12 11 0 25 0s25 12 25 26c0 19-25 44-25 44S0 45 0 26z" fill="${C}"/><text x="25" y="33" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="20" fill="#fff">!</text></g>`,
  admin:`<rect width="320" height="180" fill="${L}"/><rect x="92" y="18" width="136" height="150" rx="16" fill="#fff" stroke="${W}" stroke-width="3"/><rect x="92" y="18" width="136" height="34" rx="16" fill="${W}"/><rect x="92" y="38" width="136" height="14" fill="${W}"/><text x="108" y="40" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#fff">Presenças</text>${[0,1,2,3].map(i=>`<rect x="106" y="${64+i*24}" width="14" height="14" rx="4" fill="${i<3?C:'none'}" stroke="${C}" stroke-width="2"/><rect x="128" y="${68+i*24}" width="${70-i*8}" height="6" rx="3" fill="${W}" opacity=".7"/>`).join('')}<circle cx="248" cy="52" r="20" fill="${C}"/><path d="M239 52l6 6 12-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>`,
- pedidos:`<rect width="320" height="180" fill="${L}"/>${[['Estoque',24],['Pedidos',122],['Financeiro',220]].map(([n,x],i)=>`<rect x="${x}" y="60" width="76" height="60" rx="12" fill="${i==1?W:'#fff'}" stroke="${W}" stroke-width="2"/><text x="${x+38}" y="95" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="${i==1?'#fff':W}">${n}</text>`).join('')}<path d="M100 90h18M198 90h18" stroke="${C}" stroke-width="3"/><path d="M112 84l8 6-8 6M210 84l8 6-8 6" fill="${C}"/>${['CSV','PostgreSQL','API REST'].map((t,i)=>`<rect x="${[40,100,206][i]}" y="138" width="${t.length*7+20}" height="24" rx="12" fill="${C}"/><text x="${[50,110,216][i]}" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#fff">${t}</text>`).join('')}<text x="160" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#6b5359">3 formas de integrar</text>`,
+ pedidos:`<rect width="320" height="180" fill="${L}"/>${[['Estoque',24],['Pedidos',122],['Financeiro',220]].map(([n,x],i)=>`<rect x="${x}" y="60" width="76" height="60" rx="12" fill="${i==1?W:'#fff'}" stroke="${W}" stroke-width="2"/><text x="${x+38}" y="95" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="${i==1?'#fff':W}">${n}</text>`).join('')}<path d="M100 90h18M198 90h18" stroke="${C}" stroke-width="3"/><path d="M112 84l8 6-8 6M210 84l8 6-8 6" fill="${C}"/>${['CSV','PostgreSQL','API REST'].map((t,i)=>`<rect x="${[40,100,206][i]}" y="138" width="${t.length*7+20}" height="24" rx="12" fill="${C}"/><text x="${[50,110,216][i]}" y="154" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#fff">${t}</text>`).join('')}<text x="160" y="40" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#6b5359">Formas de integrar</text>`,
  estoque:`<rect width="320" height="180" fill="${L}"/><g stroke="${W}" stroke-width="4"><path d="M60 30v140M260 30v140M60 72h200M60 118h200M60 164h200"/></g>${[[76,40,40,32],[122,48,30,24],[170,36,50,36],[80,88,48,30],[140,92,36,26],[190,84,54,34],[100,134,38,30],[150,138,58,26]].map(([x,y,w,h],i)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${i%3==1?C:W}" opacity="${i%3==2?.75:1}"/>`).join('')}`,
  parallel:`<rect width="320" height="180" fill="${L}"/>${[0,1,2,3,4].map(i=>`<path d="M24 ${34+i*28}H${150+i*26}" stroke="${i==2?C:W}" stroke-width="${i==2?7:5}" stroke-linecap="round"/><circle cx="${150+i*26}" cy="${34+i*28}" r="7" fill="${i==2?C:W}"/>`).join('')}<path d="M292 20v140" stroke="#6b5359" stroke-width="2" stroke-dasharray="4 6"/><text x="286" y="174" text-anchor="end" font-family="Inter,sans-serif" font-size="11" fill="#6b5359">chegada</text>`
 };
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const grid=document.getElementById('grid');
-grid.innerHTML=P.map((p,i)=>`<article class="card${i===P.length-1?' wide':''}" data-f="${p.f.join(' ')}">
- <div class="art"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[p.art]}</svg></div>
- <div class="body"><div class="kind">${esc(p.kind)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>${p.w?`<div class="win"><b>Destaque:</b> ${esc(p.w)}</div>`:''}
+grid.innerHTML=P.map((p,i)=>`<article class="card" data-f="${p.f.join(' ')}">
+ <div class="art" data-open="${p.id}"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[p.art]}</svg></div>
+ <div class="body"><div class="kind">${esc(p.kind)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>
  <ul class="tags">${p.s.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
- <div class="repo">${p.l.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}${p.priv?'<span>Repositório privado</span>':''}${!p.l.length&&!p.priv?'<a href="https://github.com/natmarcelino" target="_blank" rel="noopener">Ver no GitHub ↗</a>':''}</div></div>
+ <div class="repo"><button type="button" class="more" data-open="${p.id}">Detalhes</button>${p.l.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}${p.priv?'<span>Repositório privado</span>':''}${!p.l.length&&!p.priv?'<a href="https://github.com/natmarcelino" target="_blank" rel="noopener">Ver no GitHub ↗</a>':''}</div></div>
 </article>`).join('');
 
 const btns=[...document.querySelectorAll('.filters button')];
@@ -402,13 +520,28 @@ for(let y=0;y<N;y++)for(let x=0;x<N;x++){const inF=(x<8&&y<8)||(x>12&&y<8)||(x<8
 q+=finder(0,0)+finder(14,0)+finder(0,14);
 document.getElementById('qr').innerHTML=q;
 
-const scr=[0,1,2].map(i=>document.getElementById('s'+i)),tb=[0,1,2].map(i=>document.getElementById('t'+i));
+const ord=[0,3,1,2];const scr=[0,1,2,3].map(i=>document.getElementById('s'+i)),tb=[0,1,2,3].map(i=>document.getElementById('t'+i));
 let cur=0,timer=null;
 const show=i=>{cur=i;scr.forEach((g,k)=>g.classList.toggle('off',k!==i));tb.forEach((b,k)=>b.setAttribute('aria-pressed',k===i?'true':'false'))};
 const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const play=()=>{if(!still){clearInterval(timer);timer=setInterval(()=>show((cur+1)%3),4500)}};
+const play=()=>{if(!still){clearInterval(timer);timer=setInterval(()=>show(ord[(ord.indexOf(cur)+1)%4]),4500)}};
 tb.forEach((b,k)=>b.addEventListener('click',()=>{show(k);clearInterval(timer)}));
 play();
+const dlg=document.getElementById('dlg');
+const openP=id=>{const p=P.find(x=>x.id===id);if(!p)return;
+ document.getElementById('dlg-art').innerHTML=`<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">${ART[p.art]}</svg>`;
+ document.getElementById('dlg-k').textContent=p.kind;document.getElementById('dlg-t').textContent=p.t;document.getElementById('dlg-d').textContent=p.m||p.d;
+ const hl=document.getElementById('dlg-hl');hl.hidden=!p.hl;hl.innerHTML=p.hl?`<b>Destaque:</b> ${esc(p.hl)}`:'';
+ document.getElementById('dlg-s').innerHTML=p.s.map(s=>`<li>${esc(s)}</li>`).join('');
+ document.getElementById('dlg-l').innerHTML=p.l.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')+(p.priv?'<span>Repositório privado</span>':'');
+ try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
+grid.addEventListener('click',e=>{const t=e.target.closest('[data-open]');if(t)openP(t.dataset.open)});
+document.getElementById('dlg-x').addEventListener('click',()=>dlg.close?dlg.close():dlg.removeAttribute('open'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const foto=document.getElementById('foto');
+const noFoto=()=>{foto.hidden=true};
+foto.addEventListener('error',noFoto);
+if(foto.complete&&foto.naturalWidth===0)noFoto();
 const cb=document.getElementById('copy-email');
 cb.addEventListener('click',async()=>{
  const sm=document.getElementById('email-txt');const t=sm.textContent;
