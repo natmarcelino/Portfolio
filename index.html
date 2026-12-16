@@ -154,7 +154,8 @@ dialog::backdrop{background:rgba(5,2,3,.72);backdrop-filter:blur(4px)}
 .dlg-b .win b{color:var(--cherry)}
 .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(13,6,9,.75);color:#fff;font-size:22px;cursor:pointer}
 .x:focus-visible{outline:3px solid var(--cherry)}
-@media(max-width:860px){.aboutg{grid-template-columns:minmax(0,1fr)}.photo{max-width:240px}}
+@media(max-width:860px){.aboutg{grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:24px;align-items:start}}
+@media(max-width:520px){.aboutg{grid-template-columns:100px minmax(0,1fr);gap:16px}.photo{border-radius:18px}.mono{font-size:36px}.aboutg h2{font-size:28px}.aboutg p{font-size:15px}}
 @media(max-width:860px){.hero .wrap,.feat,.two,.contact .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:320px}}
 @media(max-width:600px){.links a{padding:8px 9px;font-size:14px}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.facts{gap:18px}}
 </style>
@@ -214,7 +215,6 @@ dialog::backdrop{background:rgba(5,2,3,.72);backdrop-filter:blur(4px)}
     <text x="146" y="408" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Minhas</text>
     <text x="216" y="391" font-family="Inter,sans-serif" font-size="9" fill="#6b5359">Horas</text>
     <text x="216" y="408" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="13" fill="#6e0f2c">Compl.</text>
-    <g transform="translate(318 118)"><path d="M0 22C0 10 9 0 21 0s21 10 21 22c0 16-21 36-21 36S0 38 0 22z" fill="#c2184b"/><circle cx="21" cy="21" r="8" fill="#fff"/></g>
     </g>
     <g class="scr off" id="s1">
     <rect x="122" y="60" width="164" height="378" fill="#fff"/>
@@ -516,7 +516,11 @@ btns.forEach(b=>b.addEventListener('click',()=>{
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 const N=21,S=116/N;let q='<rect x="-6" y="-6" width="128" height="128" rx="8" fill="#fff"/>';
 const finder=(x,y)=>`<rect x="${x*S}" y="${y*S}" width="${7*S}" height="${7*S}" fill="#1d0f14"/><rect x="${(x+1)*S}" y="${(y+1)*S}" width="${5*S}" height="${5*S}" fill="#fff"/><rect x="${(x+2)*S}" y="${(y+2)*S}" width="${3*S}" height="${3*S}" fill="#6e0f2c"/>`;
-for(let y=0;y<N;y++)for(let x=0;x<N;x++){const inF=(x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12);if(!inF&&rnd()>.52)q+=`<rect x="${x*S}" y="${y*S}" width="${S+.3}" height="${S+.3}" fill="#1d0f14"/>`;}
+const dark=(x,y)=>{const inF=(x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12);if(inF)return false;
+ if(y===6)return x%2===0;if(x===6)return y%2===0;
+ const ax=x-14,ay=y-14;if(ax>=0&&ax<5&&ay>=0&&ay<5)return ax===0||ay===0||ax===4||ay===4||(ax===2&&ay===2);
+ return rnd()>.5};
+for(let y=0;y<N;y++)for(let x=0;x<N;x++){if(dark(x,y))q+=`<rect x="${(x*S).toFixed(2)}" y="${(y*S).toFixed(2)}" width="${(S+.2).toFixed(2)}" height="${(S+.2).toFixed(2)}" fill="#1d0f14"/>`;}
 q+=finder(0,0)+finder(14,0)+finder(0,14);
 document.getElementById('qr').innerHTML=q;
 
